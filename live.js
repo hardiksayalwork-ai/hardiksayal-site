@@ -107,7 +107,7 @@ const box = (w, h, d, mat, r = 0.04) => new THREE.Mesh(new RoundedBoxGeometry(w,
 /* ---------- 1. hero: globe ---------- */
 function globe() {
   const { s, c, look } = sceneKit(38, [0, 1.25, 11.2], [0, 0.9, 0]);
-  const g = new THREE.Group(); g.position.y = -1.75; g.position.x = 1.35; g.scale.setScalar(0.54); s.add(g);
+  const g = new THREE.Group(); g.position.y = -2.75; g.position.x = 0.55; g.scale.setScalar(0.54); s.add(g);
   const core = new THREE.Mesh(new THREE.SphereGeometry(2.45, 48, 48),
     new THREE.MeshStandardMaterial({ color: 0x070f1c, roughness: 0.82, metalness: 0.15, envMapIntensity: 0.35, emissive: 0x0a1830, emissiveIntensity: 0.5 }));
   core.castShadow = true; g.add(core);
