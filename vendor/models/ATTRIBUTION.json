@@ -1,0 +1,104 @@
+{
+ "models": {
+  "brass_goblets": {
+   "name": "Brass Goblets",
+   "authors": {
+    "Tina": "All"
+   },
+   "licence": "CC0",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/brass_goblets"
+  },
+  "concrete_road_barrier": {
+   "name": "Concrete Road Barrier",
+   "authors": {
+    "Amal Kumar": "All"
+   },
+   "licence": "CC0",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/concrete_road_barrier"
+  },
+  "desk_lamp_arm_01": {
+   "name": "Desk Lamp Arm 01",
+   "authors": {
+    "Yann Kervran": "Rigging",
+    "Kuutti Siitonen": "Modeling & texturing"
+   },
+   "licence": "CC0",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/desk_lamp_arm_01"
+  },
+  "metal_office_desk": {
+   "name": "Metal Office Desk",
+   "authors": {
+    "Ulan Cabanilla": "All"
+   },
+   "licence": "CC0",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/metal_office_desk"
+  },
+  "painted_wooden_chair_02": {
+   "name": "Painted Wooden Chair 02",
+   "authors": {
+    "Kirill Sannikov": "All"
+   },
+   "licence": "CC0",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/painted_wooden_chair_02"
+  },
+  "potted_plant_02": {
+   "name": "Potted Plant 02",
+   "authors": {
+    "Rico Cilliers": "All"
+   },
+   "licence": "CC0",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/potted_plant_02"
+  },
+  "street_lamp_01": {
+   "name": "Street Lamp 01",
+   "authors": {
+    "Josh Dean": "All"
+   },
+   "licence": "CC0",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/street_lamp_01"
+  },
+  "street_lamp_02": {
+   "name": "Street Lamp 02",
+   "authors": {
+    "Josh Dean": "All"
+   },
+   "licence": "CC0",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/street_lamp_02"
+  },
+  "wooden_bookshelf_worn": {
+   "name": "Wooden Bookshelf Worn",
+   "authors": {
+    "Ulan Cabanilla": "All"
+   },
+   "licence": "CC0",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/wooden_bookshelf_worn"
+  },
+  "wooden_display_shelves_01": {
+   "name": "Wooden Display Shelves 01",
+   "authors": {
+    "James Ray Cock": "All"
+   },
+   "licence": "CC0",
+   "source": "Poly Haven",
+   "url": "https://polyhaven.com/a/wooden_display_shelves_01"
+  }
+ },
+ "hdri": {
+  "name": "Cobblestone Street Night (1k HDR)",
+  "authors": {
+   "Greg Zaal": "HDRI"
+  },
+  "licence": "CC0",
+  "source": "Poly Haven",
+  "url": "https://polyhaven.com/a/cobblestone_street_night"
+ }
+}
